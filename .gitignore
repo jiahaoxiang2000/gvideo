@@ -1,0 +1,52 @@
+# Godot 4+ specific ignores
+.godot/
+.import/
+
+# Godot-specific files to ignore
+export_presets.cfg  # May contain sensitive data
+*.translation
+
+# Mono-specific ignores (if using C#)
+.mono/
+data_*/
+mono_crash.*.json
+
+# Large export files (can re-render if needed)
+export/avi/
+export/png_sequences/
+export/final/
+export/previews/
+
+# System cache files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE-specific files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# Build artifacts
+*.o
+*.os
+*.so
+*.pyc
+*.pyo
+
+# Large binary assets (consider Git LFS instead)
+# Uncomment if not using Git LFS:
+# *.blend
+# *.blend1
+# *.fbx
+# *.obj
+# *.hdr
+# *.exr
